@@ -6,7 +6,7 @@
 #
 anyio==3.6.2
     # via httpx
-ast-serialize==0.12.1
+ast-serialize==0.13.1
     # via mypy
 black==26.12.0
     # via -r requirements-dev.in
@@ -36,13 +36,14 @@ idna==3.4
     #   requests
 iniconfig==2.3.1
     # via pytest
-librt==0.16.0
+librt==0.17.0
     # via mypy
-mypy==2.4.1
+mypy==2.5.0
     # via -r requirements-dev.in
-mypy-extensions==1.0.0
+mypy-extensions==1.2.0
     # via
     #   black
+    #   librt
     #   mypy
 packaging==26.3
     # via
